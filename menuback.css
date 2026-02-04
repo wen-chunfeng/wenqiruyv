@@ -1,0 +1,21 @@
+
+body{
+    background-color: #a6c1ee;
+}
+
+.container{
+    height: 100vh;
+    background-image: linear-gradient(to right, #a869d1, #50827a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn{
+
+    background-color: #a869d1;
+    color: goldenrod;
+    height: 100px;
+    width: 200px;
+    font-size: 25px;
+}

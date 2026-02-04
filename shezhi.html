@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>基础设置</title>
+    <link rel="stylesheet" href="menuback.css">
+</head>
+<body>
+    <h1>设置评委和选手</h1>
+
+    <!-- 设置评委 -->
+    <h2>设置评委</h2>
+    <form method="POST" action="texts.php">
+        <p>请输入评委姓名（每行一个）：</p>
+        <textarea name="judges" rows="5" cols="40"></textarea>
+        <br>
+        <button type="submit">保存评委</button>
+    <hr>
+    <!-- 设置选手 -->
+    <h2>设置选手</h2>
+        <p>请输入选手姓名（每行一个）：</p>
+        <textarea name="players" rows="5" cols="40"></textarea>
+        <br>
+        <button type="submit">保存选手</button>
+    </form>
+
+    <br>
+    <a href="textsystem.php">进入评分页面</a>
+    </body>
+    </html>

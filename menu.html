@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>主菜单</title>
+        <link rel="stylesheet" href="menuback.css">
+    </head>
+    <body class="container">
+        <table>
+            <tr>
+            <td><h1><button class="btn" style="border-radius: 25px; padding: 10px 30px;">1.<a href="shezhi.html">评委选手设置</a> </button></h1></td>
+            <tr>
+            <td><h1><button class="btn" style="border-radius: 25px; padding: 10px 30px;">2.<a href="textsystem.php">评分系统</a> </button></h1></td>
+            <tr>
+            <td><h1><button class="btn" style="border-radius: 25px; padding: 10px 30px;">3.<a href="looksystem.php">查询系统</a> </button></h1></td>
+            <tr>
+                <td><a href='marking.html' onclick="logout()">退出（返回登录界面）</a></td>
+
+            </tr>
+        </table>
+        <script>
+            function logout() {
+                if (confirm('确定要退出登录吗？')) {
+                    window.location.href = 'logout.php';
+                }
+            }
+        </script>
+
+    </body>
+</html>
